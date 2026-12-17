@@ -21,9 +21,9 @@ This project asks: **which CNTFET device parameters give the highest AC gain in 
 
 All three use GAA-CNTFETs. The same sweeps were run on each, and the parameter values that gave the maximum AC gain were selected.
 
-## Device model
+## Device model and simulation approach
 
-The Stanford University **Virtual Source CNTFET (VS-CNTFET)** compact model, a physics-based model for sub-10 nm CNTFETs calibrated against experimental data:
+The amplifiers are simulated at circuit level with the Stanford University **Virtual Source CNTFET (VS-CNTFET)** compact model, a physics-based model for sub-10 nm CNTFETs calibrated against experimental data. The compact model replaces device-level TCAD simulation. A circuit simulator solves it together with the amplifier circuit, first for the DC operating point and then for the AC frequency response. References for the model:
 
 - C. S. Lee, E. Pop, A. D. Franklin, W. Haensch, H.-S. P. Wong, "A compact virtual-source model for carbon nanotube FETs in the sub-10-nm regime, Part I: Intrinsic elements," *IEEE Trans. Electron Devices*, vol. 62, no. 9, pp. 3061-3069, 2015.
 - C. S. Lee, E. Pop, A. D. Franklin, W. Haensch, H.-S. P. Wong, "A compact virtual-source model for carbon nanotube FETs in the sub-10-nm regime, Part II: Extrinsic elements, performance assessment, and design optimization," *IEEE Trans. Electron Devices*, vol. 62, no. 9, pp. 3070-3078, 2015.
@@ -80,4 +80,4 @@ Gain in dB roughly doubles for two stages and triples for three, as expected for
 
 ## Repository status
 
-This repository currently holds the project description and results. SPICE netlists, model files and plots are not yet included, and neither is the simulator name and version used. They will be added under `netlists/` and `plots/`, and the README will be updated with run instructions.
+This repository currently holds the project description and results. The simulation input files, model files and plots are not yet included, and the circuit simulator name and version are not yet recorded. They will be added under `simulation/` and `plots/`, and the README will be updated with run instructions.
